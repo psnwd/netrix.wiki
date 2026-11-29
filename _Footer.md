@@ -1,0 +1,1 @@
+Netrix is free software under the [GPLv3](https://github.com/psnwd/netrix/blob/main/LICENSE), based on [Netch](https://github.com/NetchX/Netch). [Source](https://github.com/psnwd/netrix) · [Releases](https://github.com/psnwd/netrix/releases) · [Issues](https://github.com/psnwd/netrix/issues)
